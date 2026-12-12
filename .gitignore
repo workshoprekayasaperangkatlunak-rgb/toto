@@ -1,0 +1,10 @@
+# OS & editor junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# dependency / build (not used, tapi jaga-jaga)
+node_modules/
+dist/
